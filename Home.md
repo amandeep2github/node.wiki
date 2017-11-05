@@ -5,4 +5,4 @@ Mlab
 Heroku logs
 Export env variables or define in heroku config
 
-modules.exports = middlewareObj;
+module.exports = middlewareObj;
