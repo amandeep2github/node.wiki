@@ -15,3 +15,10 @@ Npm  install nodemon
 nodemon app.js
 
 npm run 'command' //in script element in package.json
+
+Nodejs.org/api
+
+Console.log(module);
+Module.export.age=25;
+
+Lodash 
