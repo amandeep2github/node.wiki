@@ -16,6 +16,10 @@ nodemon app.js
 
 npm run 'command' //in script element in package.json
 
+Yargs 
+
+
+
 
 
 Nodejs.org/api
@@ -25,4 +29,7 @@ Module.export.age=25;
 
 Lodash 
 
+Chrome://inspect
+Chrome://version
 Console.log(process.argv)
+
