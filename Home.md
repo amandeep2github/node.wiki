@@ -22,7 +22,7 @@ Axios npm module
 Yargs 
 
 
-
+app.use(express.static(__dirname))
 
 
 Nodejs.org/api
