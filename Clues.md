@@ -1,0 +1,1 @@
+express(), hbm, app.set(‘view engine’), mkdir public, mkdir views, .hbm, res.render(about.hbs), res.send({}), res.render(about.hbs, {}), {{}}, hbs.registerPartials, __dirname, /views/partials, 
