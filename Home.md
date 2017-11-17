@@ -39,3 +39,8 @@ Chrome://version
 Console.log(process.argv)
 
 Npm request package
+
+Axios
+
+Googleapi for location
+Forecast.io for weather
